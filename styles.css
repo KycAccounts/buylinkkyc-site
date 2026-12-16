@@ -45,3 +45,5 @@ a{color:#22d3ee}.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:
 .float-tg{background:#229ed9}.float-wa{background:#1faa55}
 .blog-card h3 a{color:#fff}
 @media (max-width:640px){.hero,.product-hero{grid-template-columns:1fr}.hero h1{font-size:2rem}.main-nav{margin-left:0}}
+
+html,body{overflow-x:hidden}img{max-width:100%;height:auto}
